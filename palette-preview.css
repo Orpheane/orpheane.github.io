@@ -1,0 +1,128 @@
+[data-palette="encre"] {
+  --palette-bg: #0b1e29;
+  --palette-moon: #77c3b5;
+  --palette-accent: #ffc5a8;
+  --palette-paper: #fff3df;
+}
+
+[data-palette] {
+  --palette-ink: color-mix(in srgb, var(--palette-bg) 72%, #080b0e);
+  --palette-surface: color-mix(in srgb, var(--palette-bg) 90%, var(--palette-moon));
+  --palette-glow: color-mix(in srgb, var(--palette-moon) 22%, transparent);
+  --palette-border: color-mix(in srgb, var(--palette-accent) 33%, transparent);
+  --spark-warm: color-mix(in srgb, var(--palette-paper) 85%, var(--palette-accent));
+  --spark-accent: var(--palette-accent);
+  --spark-moon: color-mix(in srgb, var(--palette-moon) 35%, var(--palette-paper));
+  --spark-white: var(--palette-paper);
+  --spark-outline: color-mix(in srgb, var(--palette-bg) 60%, var(--palette-moon));
+  --grad-hero: linear-gradient(135deg, var(--palette-moon), var(--palette-accent));
+  --grad-subtle: linear-gradient(135deg, var(--palette-glow), transparent);
+  --accent-2: var(--palette-accent);
+  --accent-3: var(--palette-moon);
+}
+
+[data-palette][data-theme="dark"] {
+  --bg: var(--palette-ink);
+  --bg-2: var(--palette-bg);
+  --bg-3: var(--palette-surface);
+  --text: var(--palette-paper);
+  --text-muted: color-mix(in srgb, var(--palette-paper) 67%, transparent);
+  --text-faint: color-mix(in srgb, var(--palette-paper) 46%, transparent);
+  --accent: var(--palette-accent);
+  --accent-glow: var(--palette-glow);
+}
+
+[data-palette][data-theme="light"] {
+  --bg: var(--palette-paper);
+  --bg-2: color-mix(in srgb, var(--palette-paper) 90%, var(--palette-moon));
+  --bg-3: color-mix(in srgb, var(--palette-paper) 79%, var(--palette-moon));
+  --text: var(--palette-bg);
+  --text-muted: color-mix(in srgb, var(--palette-bg) 74%, transparent);
+  --text-faint: color-mix(in srgb, var(--palette-bg) 55%, transparent);
+  --accent: color-mix(in srgb, var(--palette-bg) 65%, var(--palette-moon));
+  --accent-glow: var(--palette-glow);
+}
+
+[data-palette][data-theme="dark"] .site-header {
+  background: color-mix(in srgb, var(--palette-ink) 87%, transparent);
+}
+[data-palette][data-theme="light"] .site-header {
+  background: color-mix(in srgb, var(--palette-paper) 92%, transparent);
+}
+[data-palette] .brand-mark {
+  color: var(--palette-ink);
+  box-shadow: 0 0 12px var(--palette-glow);
+}
+[data-palette] .glass-hero, [data-palette] .orbit-log {
+  --orbit-accent: var(--palette-accent);
+  color: var(--palette-paper);
+  background: var(--palette-ink);
+}
+[data-palette] .glass-scene {
+  background: radial-gradient(ellipse at 76% 50%, var(--palette-surface), var(--palette-bg) 46%, var(--palette-ink) 77%);
+}
+[data-palette] .glass-halo {
+  background: radial-gradient(ellipse, var(--palette-glow), transparent 65%);
+}
+[data-palette] .glass-hero .orbit-dust {
+  background: radial-gradient(ellipse at 65% 79%, var(--palette-glow), transparent 55%);
+}
+[data-palette] .glass-horizon {
+  background: linear-gradient(transparent, var(--palette-ink) 88%);
+}
+[data-palette] .glass-hero .orbit-shade {
+  background: linear-gradient(90deg, var(--palette-ink), color-mix(in srgb, var(--palette-ink) 86%, transparent) 21%, transparent 56%);
+}
+[data-palette] .orbit-intro h1, [data-palette] .orbit-log h2 {
+  color: var(--palette-paper);
+}
+[data-palette] .glass-hero .orbit-intro h1 em {
+  color: var(--palette-accent);
+}
+[data-palette] .orbit-intro > p:not(.orbit-kicker), [data-palette] .orbit-frame figcaption {
+  color: color-mix(in srgb, var(--palette-paper) 91%, var(--palette-moon));
+}
+[data-palette] .orbit-cta {
+  background: color-mix(in srgb, var(--palette-ink) 75%, transparent);
+}
+[data-palette] .orbit-cta:hover {
+  background: var(--palette-accent);
+  color: var(--palette-ink);
+}
+[data-palette] .glass-chapters, [data-palette] .orbit-controls button {
+  border-color: var(--palette-border);
+}
+[data-palette] .glass-chapters button {
+  color: color-mix(in srgb, var(--palette-paper) 85%, var(--palette-moon));
+}
+[data-palette] .glass-chapters button[aria-pressed="true"] {
+  color: var(--palette-accent);
+  border-color: var(--palette-border);
+  background: color-mix(in srgb, var(--palette-accent) 12%, transparent);
+}
+[data-palette] .glass-pirouette {
+  background: radial-gradient(circle at 48% 39%, color-mix(in srgb, var(--palette-moon) 64%, var(--palette-paper)), var(--palette-moon) 74%);
+}
+[data-palette] .glass-pirouette::before {
+  border-color: color-mix(in srgb, var(--palette-paper) 72%, transparent);
+  box-shadow: 0 0 .6rem var(--palette-glow);
+}
+[data-palette] .glass-note {
+  text-shadow: 1px 2px var(--palette-bg), 0 0 8px var(--palette-glow);
+}
+[data-palette] .glass-game {
+  border-color: var(--palette-moon);
+}
+[data-palette] .glass-game-name {
+  border-color: var(--palette-border);
+  background: color-mix(in srgb, var(--palette-bg) 88%, transparent);
+  color: var(--palette-paper);
+}
+[data-palette] .orbit-reel {
+  scrollbar-color: var(--palette-moon) var(--palette-bg);
+}
+@media (max-width: 767px) {
+  [data-palette] .glass-hero .orbit-shade {
+    background: linear-gradient(0deg, var(--palette-ink) 2%, color-mix(in srgb, var(--palette-ink) 90%, transparent) 20%, transparent 62%);
+  }
+}
